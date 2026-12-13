@@ -175,3 +175,7 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// EMBERFALL TACTICS entrypoint note: the dossier above is built from game/
+// (14x10 grid, 3 campaign maps, 6 player classes, 5 enemy types) and the
+// four staged screenshots in screenshots/, exactly as handed in.
